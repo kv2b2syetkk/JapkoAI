@@ -1,1 +1,91 @@
--
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <title>JapkoAI | Geometry Dash Assistant</title>
+
+  <link href="https://fonts.cdnfonts.com/css/pusab" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <header class="topbar">
+      <div class="logo">
+        <span class="logo-japko">JAPKO</span><span class="logo-ai">AI</span>
+      </div>
+
+      <div class="header-right">
+        <span class="status-dot"></span>
+        <span class="status-text">AI ASSISTANT</span>
+      </div>
+    </header>
+
+    <main class="main-content">
+
+      <section class="welcome" id="welcome">
+        <div class="welcome-icon">✦</div>
+
+        <h1>WELCOME TO<br><span>JAPKOAI</span></h1>
+
+        <p>
+          Your personal Geometry Dash assistant.
+          Ask questions, discover ideas and improve your levels.
+        </p>
+
+        <div class="suggestions">
+          <button onclick="useSuggestion('Give me some original Geometry Dash level ideas')">
+            <span>✦</span> Level ideas
+          </button>
+
+          <button onclick="useSuggestion('Give me some unique decoration ideas')">
+            <span>◆</span> Decoration
+          </button>
+
+          <button onclick="useSuggestion('Explain how Geometry Dash difficulty works')">
+            <span>◈</span> Difficulty
+          </button>
+
+          <button onclick="useSuggestion('Help me create an interesting gameplay section')">
+            <span>⌁</span> Gameplay
+          </button>
+        </div>
+      </section>
+
+      <section class="chat-container" id="chatContainer">
+        <div class="messages" id="messages"></div>
+      </section>
+
+    </main>
+
+    <footer class="input-area">
+      <div class="input-box">
+        <textarea
+          id="userInput"
+          placeholder="Ask JapkoAI anything..."
+          rows="1"
+          maxlength="2000"
+        ></textarea>
+
+        <button id="sendButton" onclick="sendMessage()" aria-label="Send message">
+          ➤
+        </button>
+      </div>
+
+      <div class="footer-info">
+        <span>POWERED BY JAPKOTEAM</span>
+        <span>JAPKOAI v1.0</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
